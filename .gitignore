@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+pages.json
+chunks.json
+*.log
+.DS_Store
