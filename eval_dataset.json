@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "专升本公共选修课最低要修多少学分？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/5173.htm",
+      "http://jw.abtu.edu.cn/info/1191/4717.htm",
+      "http://jw.abtu.edu.cn/info/1191/4165.htm"
+    ],
+    "category": "数字政策"
+  },
+  {
+    "id": 2,
+    "question": "三年制专科毕业总学分最低是多少？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4165.htm"
+    ],
+    "category": "数字政策"
+  },
+  {
+    "id": 3,
+    "question": "往届生本科毕业了还能补授学士学位吗？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4289.htm",
+      "http://jw.abtu.edu.cn/info/1191/3604.htm",
+      "http://jw.abtu.edu.cn/info/1191/2854.htm",
+      "http://jw.abtu.edu.cn/info/1191/5496.htm"
+    ],
+    "category": "申请条件"
+  },
+  {
+    "id": 4,
+    "question": "申请学士学位对专业课程平均分或绩点有什么要求？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/2853.htm",
+      "https://jw.abtu.edu.cn/info/1187/2311.htm",
+      "http://jw.abtu.edu.cn/info/1191/5179.htm",
+      "http://jw.abtu.edu.cn/info/1191/4719.htm"
+    ],
+    "category": "申请条件"
+  },
+  {
+    "id": 5,
+    "question": "课程考核不合格重修超过几门不能申请学位？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/5179.htm",
+      "https://jw.abtu.edu.cn/info/1187/2311.htm",
+      "https://jw.abtu.edu.cn/info/1187/2853.htm"
+    ],
+    "category": "申请条件"
+  },
+  {
+    "id": 6,
+    "question": "参军入伍或休学产生的重修学分会计入学业预警吗？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/2928.htm"
+    ],
+    "category": "口语改写"
+  },
+  {
+    "id": 7,
+    "question": "休学最长可以休多久，本科最长学习年限是几年？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1188/2327.htm",
+      "https://jw.abtu.edu.cn/info/1187/2308.htm"
+    ],
+    "category": "数字政策"
+  },
+  {
+    "id": 8,
+    "question": "休学和复学具体怎么办理？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1188/2327.htm"
+    ],
+    "category": "流程办理"
+  },
+  {
+    "id": 9,
+    "question": "哪些学生不能申请转专业？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/2308.htm",
+      "https://jw.abtu.edu.cn/info/1187/3843.htm",
+      "https://jw.abtu.edu.cn/info/1187/4969.htm"
+    ],
+    "category": "申请条件"
+  },
+  {
+    "id": 10,
+    "question": "转专业后以前修过的课程学分怎么处理？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/4969.htm",
+      "https://jw.abtu.edu.cn/info/1187/3843.htm",
+      "https://jw.abtu.edu.cn/info/1187/2793.htm"
+    ],
+    "category": "流程办理"
+  },
+  {
+    "id": 11,
+    "question": "拿到职业资格证书或水平测试证书能抵免学分吗？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/2793.htm"
+    ],
+    "category": "口语改写"
+  },
+  {
+    "id": 12,
+    "question": "学籍注册需要满足什么条件？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1188/2316.htm",
+      "https://jw.abtu.edu.cn/info/1187/2309.htm"
+    ],
+    "category": "申请条件"
+  },
+  {
+    "id": 13,
+    "question": "毕业预审主要审核学生哪些方面？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4986.htm",
+      "http://jw.abtu.edu.cn/info/1191/4423.htm"
+    ],
+    "category": "流程办理"
+  },
+  {
+    "id": 14,
+    "question": "2026届毕业预审的对象包括哪些学生？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4986.htm"
+    ],
+    "category": "指定年份"
+  },
+  {
+    "id": 15,
+    "question": "毕业照片没采集会影响学位证注册和学信网查询吗？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4706.htm",
+      "http://jw.abtu.edu.cn/info/1191/3882.htm"
+    ],
+    "category": "口语改写"
+  },
+  {
+    "id": 16,
+    "question": "2026届毕业生图像信息采集的要求是什么？",
+    "gold_urls": [
+      "http://jw.abtu.edu.cn/info/1191/4706.htm"
+    ],
+    "category": "指定年份"
+  },
+  {
+    "id": 17,
+    "question": "2024年专升本报考怎么按成绩排名？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1193/3869.htm",
+      "https://jw.abtu.edu.cn/info/1193/3872.htm"
+    ],
+    "category": "指定年份"
+  },
+  {
+    "id": 18,
+    "question": "2024年专升本考试报名时间与通知在哪看？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1193/3872.htm",
+      "https://jw.abtu.edu.cn/info/1193/3869.htm"
+    ],
+    "category": "指定年份"
+  },
+  {
+    "id": 19,
+    "question": "国家层面的普通高等学校学生管理规定对休学怎么规定？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/2307.htm"
+    ],
+    "category": "概念区分"
+  },
+  {
+    "id": 20,
+    "question": "2025版学士学位评定委员会章程规定了哪些内容？",
+    "gold_urls": [
+      "https://jw.abtu.edu.cn/info/1187/4730.htm"
+    ],
+    "category": "指定年份"
+  }
+]
